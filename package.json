@@ -1,0 +1,22 @@
+{
+  "name": "com.xavierarpa.markdownviewer",
+  "displayName": "MarkDown Viewer",
+  "version": "1.0.0",
+  "author": "Xavier Arpa",
+  "unity": "2020.3",
+  "documentation": "README.md",
+  "description": "Unity Editor window for browsing and visualizing Markdown (.md) files directly inside the Editor.",
+  "keywords": ["markdown", "viewer", "editor", "documentation", "md"],
+  "dependencies": {},
+  "samples": [],
+  "license": "MIT",
+  "category": "Tools",
+  "repository": {
+    "url": "https://github.com/xavierarpa/MarkDownViewer.git",
+    "type": "git"
+  },
+  "bugs": {
+    "url": "https://github.com/xavierarpa/MarkDownViewer/issues"
+  },
+  "homepage": "https://github.com/xavierarpa/MarkDownViewer#readme"
+}
